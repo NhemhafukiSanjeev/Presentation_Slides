@@ -1,0 +1,509 @@
+\documentclass{beamer}
+\setbeamertemplate{navigation symbols}{\insertbiblabel}
+\setbeamertemplate{bibliography item}[text]
+\setbeamertemplate{footline}{
+	\begin{beamercolorbox}[wd=\paperwidth, sep=0.1cm]{footline}
+		\hspace*{0.1cm}
+		\hfill
+		\insertframenumber
+		/
+		\inserttotalframenumber
+		\hspace{0.1cm}
+	\end{beamercolorbox}
+}
+\graphicspath{{Images/}{./}} 
+
+\usepackage{booktabs} 
+\usetheme{Frankfurt}
+
+\usefonttheme{serif} 
+\usepackage{palatino} 
+\usepackage{opensans}
+\usepackage{ragged2e}
+
+\useinnertheme{rounded}
+
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\usepackage{multirow}
+\usepackage{xcolor} % package for colored citations
+% Define a custom command for colored citations
+\newcommand{\coloredcite}[2]{\textcolor{blue}{\cite{#2}}}
+
+\BeforeBeginEnvironment{Specific Objectives:}{
+	\setbeamercolor{block title example}{fg=white,bg=grey!50!white}
+	\setbeamercolor{block body example}{fg=cyan, bg=cyan!30!white}
+}
+\AfterEndEnvironment{example}{
+	\setbeamercolor{block title example}{fg=exblocktitlefgsave,bg=exblocktitlebgsave}
+	\setbeamercolor{block body example}{fg=exblockbodyfgsave,bg=exblockbodybgsave}
+}
+
+\title[Short Title]{Household Vulnerability and Environmental Dependence in Rural Nepal} 
+\author[Sanjeev Nhemhafuki]{Sanjeev Nhemhafuki*} 
+\institute[CEDECONTU]{Central Department of Economics \\ \smallskip {Tribhuvan University}} 
+\date[\today]{\\
+	\vspace{0.7cm}
+	\scriptsize \today}
+
+\begin{document}
+	{
+		\setbeamercolor{background canvas}{bg=}
+		\includegraphics[width=0.86\paperwidth,height=0.86\paperheight]{front.pdf}
+	}
+	\begin{frame}[plain]
+		\titlepage  
+	\end{frame}
+	
+	\begin{frame}
+		\frametitle{Outline of Contents}
+		\tableofcontents % Table of contents slide
+	\end{frame}
+	
+	
+	\section{Background of the study}
+	\begin{frame}[t]{Background of the study}
+		\begin{itemize}
+			\item \begin{justify} 
+				\small 43.5\%  - Global rural population \small\coloredcite{}{r1} (World World Bank, 2021), declining trend, projected to be 68\% urban by \small\coloredcite{}{r2} 2050 (United Nations, 2018).
+			\end{justify} 
+			
+			\item \begin{justify}
+				\small 3.4 billion rural population \small\coloredcite{}{r3} vulnerable (World Bank, 2022), 80\% of extremely poor reside in rural areas  (FAO et al., 2021) \small\coloredcite{}{r4}, climate change \small\coloredcite{}{r5} a risk to their livelihoods  (Gemenne, 2022). \small\coloredcite{}{r6} susceptible to migration due to environmental, political, and economic factors (McNamara et al., 2016) \small\coloredcite{}{r7}.
+			\end{justify}
+			\item \begin{justify}
+				\small Rural population - migration to urban areas - uneven distribution of resources - creating competition in urban areas - opportunities and resources in rural areas are wasted - \small\coloredcite{}{r8} scarcity of resources in urban areas (Artuso,
+				2011).
+			\end{justify}
+			\item \begin{justify}
+				\small Studying rural populations’ livelihoods  essential - address poverty and provide safety nets during economic shortfalls as they heavily depend on natural resources for income, according to  (Nawrotzki et al., 2012) \small\coloredcite{}{r9} and  (Angelsen & Wunder, 2003) \small\coloredcite{}{r10}.
+			\end{justify}
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}[t]{Background of the study}
+		\begin{center}        \includegraphics[width=0.9\paperwidth,height=0.8\paperheight]{Envrionmental dependency.pdf}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}[t]{Background of the study}
+		\begin{itemize}
+			\item \begin{justify} \small Nawrotzki  et. al (2012) \small\coloredcite{}{r9} - central importance of natural resources in rural livelihoods. 
+			\end{justify}
+			\item \begin{justify}
+				\small Charlery \& Walelign (2015) \small\coloredcite{}{r11} - those classified as income poor exhibit a higher dependence on environmental resource.
+			\end{justify}
+			\item \begin{justify}
+				\small Walelign & Jiao (2017) - higher reliance on environmental resources within the cluster employing the least remunerative strategies \small\coloredcite{}{r12}.
+			\end{justify}
+			\item \begin{justify}
+				\small Walelign et al. (2020) - households with high reliance on environmental resources exhibit lower income and asset endowments \small\coloredcite{}{r13}.
+			\end{justify}
+			\item \begin{justify}
+				\small Chhetri et al. (2022) - forest and environmental income remain the primary source of income and livelihoods for poor and marginalized households, with a  notable decrease in forest and environmental incomes as household income increases \small\coloredcite{}{r14}. 
+			\end{justify}
+		\end{itemize}
+	\end{frame}
+	
+	\section{Statement of the Problem}
+	\begin{frame}[t]{Statement of the Problem}
+		\begin{itemize}
+			\item \begin{justify} 
+				\small Many rural households in developing countries heavily rely on natural resources and the environment (Adger, \small\coloredcite{}{r15}; Ahmadpour et al., 2020a \small\coloredcite{}{r16}; Chambers & Conway, 1992\small\coloredcite{}{r17}; Ellis, 1999 \small\coloredcite{}{r18}), but past literature has not thoroughly studied environmental dependency and its influence on household vulnerability.  
+			\end{justify} 
+			
+			\item \begin{justify} 
+				\small Moreover, although (Mao et al., 2020 \small\coloredcite{}{r19}; Shan & Ahmed, 2020\small\coloredcite{}{r20}; Lorato, 2019) have conducted some analysis on the determinants of rural livelihood strategies. 
+			\end{justify}
+			
+			\item \begin{justify} 
+				\small Past literature has not thoroughly studied environmental dependency and its influence on household vulnerability. This could hinder the provision of a more accurate representation of environmental dependency, potentially limiting our understanding of the true impact of environmental changes on rural household vulnerability. \end{justify}  
+		\end{itemize}
+	\end{frame}
+	
+	\section{Research Question}
+	\begin{frame}[t]
+		\frametitle{Research Question}             
+		
+		\begin{block}{RQ1:}
+			\begin{itemize}	
+				\item What are the differences in household vulnerability across households and regions in rural Nepal?
+			\end{itemize}
+		\end{block} 
+		\begin{exampleblock}{RQ2:}
+			\begin{itemize}	
+				\item What are the factors that affect the vulnerability of rural households and regions in Nepal?
+			\end{itemize}
+		\end{exampleblock}
+	\end{frame}
+	
+	\section{Research Objectives}
+	\begin{frame}[t]
+		\frametitle{Research Objectives}             
+		
+		\begin{block}{General Objectives:}
+			\begin{itemize}	
+				\item \small Provide an overview of rural household 
+				vulnerability across households.
+				\item \small Determine the factors that affect the household vulnerability with a focus on rural household’s reliance on environmental resources.
+			\end{itemize}
+		\end{block} 
+		\begin{exampleblock}{Specific Objectives:}
+			\begin{itemize}	
+				\item \small Compare the extent of rural household vulnerability within and across the households in selected villages from rural Nepal. Analyze the differences in the degree of vulnerability among these strategies.
+				\item \small Identify and analyze the primary determinants 
+				influencing the rural household vulnerability in Nepal, with a particular emphasis on the environmental reliance.
+			\end{itemize}
+		\end{exampleblock}
+	\end{frame}
+	
+	
+	\section{A brief review of Literature}
+	\begin{frame}[allowframebreaks]
+		\frametitle{A brief review of Literature}
+		\textbf{\textit{Theoritical Review:}}
+		\begin{itemize}
+			\item \begin{justify} \small The main economic theory to study the sustainable livelihoods was developed by Robert Chambers and Gordon Conway in mid 1980s. The author created the Sustainable Livelihood Approach (SLA) to evaluate various vulnerability contexts to improve the effectiveness of development cooperation.
+			\end{justify}
+			
+			\item \begin{justify} \small Chambers \& Conway (1992) contends that a sustainable livelihood can withstand stress and shock, maintain or improve its assets and capabilities, and create opportunities for future generations to live sustainably\small\coloredcite{}{r21}.
+			\end{justify}
+			\item \begin{justify} \small Some of the well-known livelihood frameworks are those proposed by the Department of International Department DfID (1999) \small\coloredcite{}{r22}, Ellis (1999) \small\coloredcite{}{r23} and Scoones (2013)\small\coloredcite{}{r24}.
+			\end{justify}
+		\end{itemize}
+	\end{frame}
+	\begin{frame}[t]{A brief review of Literature II }
+		\textbf{\textit{Household Vulnerability:}}
+		\begin{itemize}
+			\item \begin{justify} \small Zhang et al. (2020), a study conducted in China suggests that all forms of capital (financial, human, natural, physical, and social capital) of a household were important determinants of household vulnerability \small\coloredcite{}{r25}.
+			\end{justify}
+			\item \begin{justify} \small Gaisie et al. (2021) find that Ghanian household capitals indicating higher economic status were linked to worse impacts from flooding but were essential for facilitating household recovery over time \small\coloredcite{}{r26}.\end{justify}
+			\item \small Rahman et al. (2023) quantify cyclone vulnerability in rural Bangladesh, emphasizing the multidimensional nature of vulnerability encompassing social, economic, physical, institutional, environmental, and attitudinal factors. The research reveals distinct vulnerability patterns, particularly in environmental and composite aspects\small\coloredcite{}{r27}.
+			
+			\item \small Notenbaert et al. (2013) study suggests that the distance to paved roads, income diversification, and savings of households significantly influence household vulnerability \small\coloredcite{}{r28}.
+		\end{itemize}
+	\end{frame}
+	
+	\begin{frame}[t]{A brief review of Literature III }
+		\textbf{\textit{Review of National Studies:}}
+		\begin{itemize}
+			\item \begin{justify} \small Aksha et al. (2019) investigated social vulnerability in Nepal by adapting Social Vulnerability Index (SoVI) methods to the Nepalese context using the full data set of the 2011 census provided by the Central Bureau of Statistics (CBS). \small\coloredcite{}{r29}.
+			\end{justify}
+			\item \begin{justify} \small Shahi & Shreezal (2020) estimate the vulnerability score for Nepal using a three-stage feasible generalized least square technique to assess the vulnerability to poverty. Using the third round of Nepal Living Standard Survey data. \small\coloredcite{}{r26}.\end{justify}
+			
+			\item \small On a household level, Bista (2019) examines the relationship between the magnitude of climate variability and household vulnerability in the catchment areas of Sot Khola sub-water basin in the western mountainous Surkhet, Nepal.\small\coloredcite{}{r31}.
+			
+			\item \small A study by Gerlitz et al. (2017) based on Hindu Kush Himalayas (HKH) collects data from 2311 households from six districts (Khotang, Udaypur, Siraha, Dolakha, Sunsari, Kavrepalanchok) in Koshi sub-basin in Nepal and computes the Multidimensional Livelihood Index (MLVI). \small\coloredcite{}{r32}
+		\end{itemize}
+	\end{frame}
+	
+	
+	\section{Research Gap}
+	\begin{frame}
+		\frametitle{Research Gap}
+		\vfill
+		\begin{block}{RG:}
+			\begin{itemize}
+				\item \begin{justify} Scant literature on the  
+					association of Environmental Dependency and Household Vulnerability. \end{justify} 
+				
+				\item \begin{justify} Predominant reliance on cross-sectional data in the assessment of Household Vulnerability. \end{justify} 
+				
+				\item \begin{justify} Fill gap: utlization of longitudinal data to capture the intertemporal dynamics of the household vulnerability in the diverse physio-graphic regions on Nepal.\end{justify} 
+				
+			\end{itemize}
+		\end{block}
+		\vfill
+	\end{frame}
+	
+	\section{Research Methodology}
+	\begin{frame}
+		\frametitle{Research Design}
+		\begin{exampleblock}{RD:}
+			\begin{itemize}
+				\item Descriptive and analytical
+				\item Construction of Household Vulnerability Index based on various capitals owned by the households
+				\item Environmental Dependency and Household Vulnerability
+			\end{itemize}
+		\end{exampleblock}
+	\end{frame}
+	
+	\begin{frame}
+		\frametitle{Conceptual Framework}
+		\begin{exampleblock}{\centering Objective 1:Household Vulnerability Index}
+		\end{exampleblock}
+		\includegraphics[width=0.9\paperwidth,height=0.7\paperheight]{Objective 1.pdf}
+	\end{frame}
+	\begin{frame}
+		\frametitle{Conceptual Framework}
+		\begin{exampleblock}{\centering Objective 2:Household Vulnerability and Environmental Dependence}
+		\end{exampleblock}
+		\includegraphics[width=0.9\paperwidth,height=0.65\paperheight]{Objective 2.pdf}
+	\end{frame}
+	
+	\begin{frame}
+		\frametitle{Sources of Data}
+		\begin{exampleblock}{Sources of Data:}
+			\begin{itemize}
+				\item Poverty and Environment Network (PEN) Data set 
+			\end{itemize}
+		\end{exampleblock}
+		\begin{center}
+			\includegraphics[width=0.7\paperwidth,height=0.55\paperheight]{Study site.PNG}
+		\end{center}
+	\end{frame}
+	\begin{frame}
+		\frametitle{Variables}
+		\begin{exampleblock}{Variables used in HVI Construction}
+		\end{exampleblock}
+		\begin{center}
+			\includegraphics[width=0.8\paperwidth,height=0.65\paperheight]{Variables used in HVI.pdf}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}
+		\frametitle{Variables}
+		\begin{exampleblock}{Factors affecting HVI}
+		\end{exampleblock}
+		\vspace{-65pt}
+		\begin{center}
+			\includegraphics[width=0.80\paperwidth,height=0.75\paperheight]{Factors affecting HVI.pdf}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}
+		\frametitle{Techniques of Data Analysis}
+		\begin{block}{Household Vulnerability Index Construction}
+			\textbf{\textit{Mini-Max Method:}}
+			\begin{align}
+				\text{X}_{\text{ij}} &= \frac{X_{\text{i}} - X_{\text{Minj}}}{X_{\text{Maxj}} - X_{\text{Minj}}} \tag{1} \\[0.5cm] 	
+				\text{X}_{\text{ij}} &= \frac{X_{\text{Maxj}} - X_{\text{i}}}{X_{\text{Maxj}} - X_{\text{Minj}}} \tag{2}\\[0.5cm]
+				\text{HVI}_{\text{Cij}} &= \frac{1}{n}\sum_{i=1}^{n}\text{X}_{\text{ij}} \tag{3}\\[0.5cm]
+				\text{HVI}_{\text{ij}} &= \sum_{i=1}^{n}\text{HVI}_{\text{Cij}} \tag{4}
+			\end{align} 
+		\end{block}
+	\end{frame}
+	
+	\begin{frame}
+		\frametitle{Techniques of Data Analysis}
+		\begin{block}{Household Vulnerability and Environmental Dependence}
+			\textbf{\textit{Pooled OLS, Fixed Effect, Random Effect}}
+			\begin{align}
+				\mathit{HVI}_{i,t} &= \beta_{0} + \delta \mathit{\mathbf{ED}_{i,t}} + \mathbf{X}_{i,t} \beta + \mathbf{Z}_i \lambda + \mathbf{T}_t \delta_t + \boldsymbol{\epsilon}\tag{5}
+			\end{align}
+			Where,  
+			\\
+			\textit{HVI \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ = Household Vulnerability Index}\\
+			
+			\textit{ED \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ = Environmental Dependence}\\
+			
+			\textit{X \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ = Controls (Dependency ratio, Debt, Shocks)}\\
+			
+			\textit{Z \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \  = Time invariant fixed effects (District and VDC)}\\
+			
+			\textit{T \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ = Year control variable}\\
+			
+			\textit{ \beta_{0}, \delta, \beta, \lambda, \delta_t   \ \ \ \ = Parameters }\\
+			\vspace{0.5cm}
+		\end{block} 
+	\end{frame}      
+	
+	\begin{frame}{Techniques of Data Analysis}
+		\begin{exampleblock}{Diagnostic Tests}
+			\begin{itemize}
+				\item Individual Effects Test
+				\item Time Fixed Effects Test
+				\item  Breusch-Pagan Lagrange Multiplier (BPLM) Test
+				\item  Hausman Specification Test
+			\end{itemize}
+		\end{exampleblock}
+	\end{frame}
+	
+	\section{Results and Discussions}
+	\begin{frame}{Radar Chart}
+		\begin{block}{District level Household Vulnerability}
+			\begin{table}[H]
+				\resizebox{\textwidth}{!}{%
+					\begin{tabular}{cccccccccc} \hline
+						\multirow{2}{*}{\textbf{\begin{tabular}[c]{@{}c@{}}Year/\\ District\end{tabular}}} & \multicolumn{3}{c}{\textbf{2006}}                                                                                                                                     & \multicolumn{3}{c}{\textbf{2009}}                                                                                                                                     & \multicolumn{3}{c}{\textbf{2012}}                                                                                                                                     \\ \hline
+						& \textbf{Chitwan}                                      & \textbf{Kaski}                                        & \textbf{Mustang}                                      & \textbf{Chitwan}                                      & \textbf{Kaski}                                        & \textbf{Mustang}                                      & \textbf{Chitwan}                                      & \textbf{Kaski}                                        & \textbf{Mustang}                                      \\ \hline
+						\textbf{HVI}                                                                       & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.62\\ (0.04)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.64\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.04)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.63\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.62\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.63\\ (0.05)\end{tabular} \\ \hline \hline
+					\end{tabular}
+				}
+			\end{table}
+		\end{block}
+		\vspace{-165pt}
+		\begin{center}
+			\includegraphics[width=1.12\textwidth]{HVI_Summary_District_Panel25012024.pdf}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}{Radar Chart}
+		\begin{block}{Village level Household Vulnerability}
+			\begin{table}[H]
+				\resizebox{\textwidth}{!}{%
+					\begin{tabular}{cccclccclcccl} \hline
+						\multirow{2}{*}{\textbf{\begin{tabular}[c]{@{}c@{}}Year/\\ District\end{tabular}}} & \multicolumn{4}{c}{\textbf{2006}}                                                                                                                                                                                             & \multicolumn{4}{c}{\textbf{2009}}                                                                                                                                                                                             & \multicolumn{4}{c}{\textbf{2012}}                                                                                                                                                                                             \\ \hline
+						& \textbf{Chainpur}                                     & \textbf{Hemja}                                        & \textbf{Kunjo}                                        & \textbf{Lete}                                         & \textbf{Chainpur}                                     & \textbf{Hemja}                                        & \textbf{Kunjo}                                        & \textbf{Lete}                                         & \textbf{Chainpur}                                     & \textbf{Hemja}                                        & \textbf{Kunjo}                                        & \textbf{Lete}                                         \\ \hline
+						\textbf{HVI}                                                                       & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.62\\ (0.04)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.65\\ (0.04)\end{tabular} & \begin{tabular}[c]{@{}l@{}}0.63\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.04)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.64\\ (0.04)\end{tabular} & \begin{tabular}[c]{@{}l@{}}0.63\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.61\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.62\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}c@{}}0.63\\ (0.05)\end{tabular} & \begin{tabular}[c]{@{}l@{}}0.61\\ (0.05)\end{tabular} \\ \hline \hline
+					\end{tabular}
+				}
+			\end{table}
+		\end{block}
+		\vspace{-35pt}
+		\begin{center}
+			\includegraphics[width=1\textwidth]{HVI_Summary_VDC_25012024.pdf}
+		\end{center}
+	\end{frame}
+	
+	\begin{frame}{Persistence and Transience of Household Vulnerability}
+		\begin{exampleblock}{Vulnerability level across the waves of survey}
+			\begin{table}[H]
+				\begin{center}
+					\begin{tabular}{lccc} \hline
+						\textbf{Vulnerability level} & \textbf{2006}            & \textbf{2009}            & \textbf{2012}           \\ \hline
+						High                         & 55                       & 43                       & 41                      \\
+						Moderate                     & 302                      & 289                      & 297                     \\
+						Low                          & 71                       & 96                       & 90                \\ \hline \hline     
+					\end{tabular}\\
+				\end{center}
+			\end{table}
+		\end{exampleblock}
+		
+		\begin{alertblock}{Persistence of Vulnerability of the Households 2006-2009-2012}
+			\begin{table}[H]
+				\begin{center}
+					\begin{tabular}{lc} \hline
+						\textbf{Vulnerability level} & \textbf{No. of Households} \\	\hline
+						High to High & 6 \\
+						Low to Low            & 18         \\
+						Moderate to Moderate  & 163  \\ \hline \hline     
+					\end{tabular} \\
+				\end{center}
+			\end{table}
+		\end{alertblock}
+	\end{frame}
+	
+	\begin{frame}{Persistence and Transience of Household Vulnerability}
+		\begin{block}{Transition Matrix of the Household Vulnerability}
+			\begin{table}[H]
+				\begin{center}
+					\begin{tabular}{lcc} \hline
+						\textbf{Vulnerability Level} & \textbf{2006-2009} & \textbf{2009-2012} \\ \hline
+						High to High                 & 12                 & 11                 \\
+						High to low                  & 7                  & 2                  \\
+						High to Moderate             & 36                 & 30                 \\
+						Low to High                  & 2                  & 3                  \\
+						Low to Low                   & 36                 & 41                 \\
+						Low to moderate              & 33                 & 52                 \\
+						Moderate to High             & 29                 & 27                 \\
+						Moderate to low              & 53                 & 47                 \\
+						Moderate to Moderate         & 220                & 215       \\ \hline \hline        
+					\end{tabular} \\
+				\end{center}
+			\end{table}
+		\end{block}
+	\end{frame}
+	
+	\begin{frame}{Persistence and Transience of Household Vulnerability}
+		\begin{exampleblock}{}
+			\begin{center}
+				\includegraphics[width=1\textwidth]{Sankey.pdf}
+			\end{center} 
+		\end{exampleblock}
+	\end{frame}
+	
+	\begin{frame}{Results from Empirical Analysis}
+		\begin{exampleblock}{Panel Data Regression}
+			\begin{center}
+				\includegraphics[width=0.7\paperwidth,height=0.7\paperheight]{Panel Data Regression.png}
+			\end{center} 
+		\end{exampleblock}
+	\end{frame}
+	
+	\begin{frame}{Results from Empirical Analysis}
+		\begin{exampleblock}{Pooled OLS Regression}
+			\begin{center}
+				\includegraphics[width=0.7\paperwidth,height=0.7\paperheight]{PooledOLS.png}
+			\end{center} 
+		\end{exampleblock}
+	\end{frame}
+	
+	\begin{frame}{Results from Empirical Analysis}
+		\begin{exampleblock}{Random Effects Regression}
+			\begin{center}
+				\includegraphics[width=0.7\paperwidth,height=0.7\paperheight]{Random Effects.png}
+			\end{center} 
+		\end{exampleblock}
+	\end{frame}
+	
+	\begin{frame}{Results from Empirical Analysis}
+		\begin{exampleblock}{Fixed Effects Regression}
+			\begin{center}
+				\includegraphics[width=0.7\paperwidth,height=0.7\paperheight]{Fixed Effects.png}
+			\end{center} 
+		\end{exampleblock}
+	\end{frame}
+	
+\begin{frame}{Diagnostic Tests}
+	\begin{exampleblock}{}
+		\begin{center}
+			\includegraphics[width=0.7\paperwidth,height=0.7\paperheight]{Time and Individual Fixed effects.jpg\\
+			}
+		\end{center} 
+	\end{exampleblock}
+\end{frame}	
+	
+\begin{frame}{Diagnostic Tests}
+	\begin{exampleblock}{}
+		\begin{center}
+			\includegraphics[width=0.7\paperwidth,height=0.7\paperheight]{BPLM Hausman.pdf\\
+			}
+		\end{center} 
+	\end{exampleblock}
+\end{frame}		
+	
+	\begin{frame}{Discussion}
+		\begin{block}{Discussion}
+			\scriptsize \begin{itemize}
+				\item Environmental Dependence \& Household Vulnerability negative relationship in POLS (1), POLS (2) and RE in Table Panel Data Regression . 
+				\item Positive and significant relationship of Environmental Dependence with the outcome variable, even after controlling for control variables in the step-wise Pooled OLS regression, Random Effects regression and Fixed Effects regression.
+				\item Control variable Debt had a negative association with the Household Vulnerability. However, the association is not significant.
+				\item Dependency ratio depicted to have significantly positive relationship with the Household Vulnerability.
+				\item Shock also displayed a positive relationship with the Household Vulnerability. However, the significance was only observed in the model 4 of all models. 
+				\end{itemize} 
+		\end{block}
+	\end{frame}
+	\section{Conclusions }
+	
+	\begin{frame}{Conclusions}
+		\begin{exampleblock}{Conclusions}  
+			
+			\begin{itemize} \scriptsize
+				\item Positive association to Environmental Dependency to the Household Vulnerability.
+				\item Increase in Environmental  Dependency, the vulnerability level increases.
+				\item Debt decreases the vulnerability.
+				\item Dependency ratio increases vulnerability increases.
+				\item Shock increases vulnerability level.
+				\item Some level of Vulnerability in all districts. However, Mountainous district depicted higher level of vulnerability.
+				\item This contrast between the Nepal’s diverse geographic landscape must be taken into consideration while drafting the interventions to address specific vulnerabilities.
+				\item  Policies that attempt to lower the dependency on the environment must be designed and implemented in rural setting.
+				\item Additionally, community-level resilience programs, educational initiatives, and cross-sectoral collaboration could be proposed to address the multifaceted nature of household vulnerability.
+				\item Foster sustainable development, resilience, and improved livelihoods in rural Nepalese communities.      
+			\end{itemize}
+		\end{exampleblock}
+	\end{frame}
+	
+	\section{Reference}
+	\begin{frame}[allowframebreaks]
+		\frametitle{References}
+		\tiny{\bibliographystyle{abbrv}}
+		\scriptsize\bibliography{bibfile} 
+		
+	\end{frame}
+	
+	\begin{frame}
+		\includegraphics[width=1.20\textwidth]{thank you.jpg}
+	\end{frame}
+	
+\end{document} 

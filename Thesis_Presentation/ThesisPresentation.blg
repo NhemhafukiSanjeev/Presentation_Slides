@@ -1,0 +1,72 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: ThesisPresentation.aux
+Reallocating 'name_of_file' (item size: 1) to 6 items.
+The style file: abbrv.bst
+Reallocating 'name_of_file' (item size: 1) to 8 items.
+Database file #1: bibfile.bib
+I was expecting a `,' or a `}'---line 71 of file bibfile.bib
+ :   
+ :   howpublished={https://www.delmi.se/media/l4acp0cq/delmi-research-overview-2022_2-webb}
+(Error may have been on previous line)
+I'm skipping whatever remains of this entry
+Name 1 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1049 of file abbrv.bst
+Name 2 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1049 of file abbrv.bst
+Name 3 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1049 of file abbrv.bst
+Name 4 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1049 of file abbrv.bst
+Name 1 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1090 of file abbrv.bst
+Name 2 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1090 of file abbrv.bst
+Name 3 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1090 of file abbrv.bst
+Name 4 in "FAO, and IFAD, and UNICEF, and WFP, and WHO" has a comma at the end for entry r4
+while executing---line 1090 of file abbrv.bst
+Warning--empty journal in r4
+Warning--empty journal in r5
+You've used 31 entries,
+            2118 wiz_defined-function locations,
+            676 strings with 9105 characters,
+and the built_in function-call counts, 9651 in all, are:
+= -- 952
+> -- 467
+< -- 2
++ -- 188
+- -- 154
+* -- 651
+:= -- 1657
+add.period$ -- 95
+call.type$ -- 31
+change.case$ -- 168
+chr.to.int$ -- 0
+cite$ -- 33
+duplicate$ -- 350
+empty$ -- 750
+format.name$ -- 154
+if$ -- 1980
+int.to.chr$ -- 0
+int.to.str$ -- 31
+missing$ -- 29
+newline$ -- 157
+num.names$ -- 62
+pop$ -- 169
+preamble$ -- 1
+purify$ -- 139
+quote$ -- 0
+skip$ -- 246
+stack$ -- 0
+substring$ -- 550
+swap$ -- 48
+text.length$ -- 2
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 120
+warning$ -- 2
+while$ -- 97
+width$ -- 33
+write$ -- 333
+(There were 9 error messages)
